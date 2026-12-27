@@ -217,8 +217,6 @@ A identidade deverá evoluir sem contradizer o DNA da Atlas Home.
 
 # Status do Documento
 
-Versão: 1.0 (Rascunho)
+Versão: 1.0
 
-Status: Em revisão
-
-Pendência: validar a imagem de identidade visual em relação ao texto aprovado.
+Status: Aprovado
