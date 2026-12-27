@@ -1,91 +1,98 @@
-# Manifesto Atlas
+# Manifesto Atlas Home
 
 > Existe uma inteligência silenciosa cuidando da sua casa.
 
-![Manifesto](../../assets/branding/01-manifesto.png)
+![Manifesto Atlas Home](../../assets/branding/01-manifesto.png)
 
 ---
 
-## A tecnologia evoluiu.
+## A tecnologia deve se adaptar às pessoas.
 
-Hoje podemos acender luzes com a voz.
+Acender uma luz pela voz.
 
-Abrir portas pelo celular.
+Controlar a temperatura pelo celular.
 
-Controlar a temperatura sem sair do sofá.
+Preparar a casa para a chegada dos moradores.
 
-Mas, muitas vezes, a tecnologia ainda exige que as pessoas se adaptem a ela.
+A automação amplia as possibilidades de uma residência. Mas essas possibilidades só fazem sentido quando tornam a vida mais simples.
 
-Nós acreditamos no contrário.
+Uma casa inteligente não deveria exigir atenção constante para funcionar.
 
-A tecnologia deve se adaptar às pessoas.
-
----
-
-## A Atlas nasceu com esse propósito.
-
-Não queremos criar apenas mais um sistema de automação residencial.
-
-Queremos criar uma plataforma que compreenda a casa.
-
-Que respeite a privacidade.
-
-Que seja transparente.
-
-Que esteja presente apenas quando realmente necessária.
-
-Uma inteligência que trabalha silenciosamente para tornar a vida mais simples.
+Nem transformar seus moradores em especialistas.
 
 ---
 
-## Inteligência não significa complexidade.
+## A Atlas Home nasce dessa ideia.
 
-Uma casa inteligente não deve ser difícil de usar.
+Reunir dispositivos, informações e automações em uma experiência que faça sentido para quem vive na casa.
 
-Ela deve parecer natural.
+Compreender contextos.
 
-As automações devem acontecer no momento certo.
+Reduzir tarefas repetitivas.
 
-As informações devem aparecer apenas quando forem úteis.
+Apresentar informações úteis.
 
-A tecnologia deve desaparecer para que a experiência permaneça.
+Auxiliar quando necessário.
 
----
-
-## Privacidade não é um recurso.
-
-É um princípio.
-
-A Atlas foi concebida para funcionar localmente sempre que possível.
-
-Os dados pertencem ao usuário.
-
-Sempre será possível entender:
-
-- quais informações estão sendo utilizadas;
-- quais permanecem dentro da residência;
-- quando algum dado sair da rede local;
-- por qual motivo isso aconteceu.
-
-Nenhuma decisão importante será tomada escondida do usuário.
+Uma inteligência silenciosa, trabalhando a favor dos moradores.
 
 ---
 
-## Segurança é construída em camadas.
+## Inteligência deve trazer simplicidade.
 
-Uma casa inteligente também deve ser uma casa segura.
+A complexidade técnica deve ser resolvida pela plataforma.
 
-Por isso, ações críticas exigirão múltiplas validações.
+Para os moradores, a experiência deve ser clara, organizada e natural.
 
-A Atlas nunca abrirá mão da segurança em nome da conveniência.
+As informações precisam aparecer quando forem úteis.
+
+As interações devem ter uma finalidade.
+
+A tecnologia pode permanecer em segundo plano sem esconder o que faz.
 
 ---
 
-## Inteligência Artificial existe para ajudar.
+## Privacidade começa na forma de construir.
 
-Não para substituir as pessoas.
+A casa é um espaço pessoal.
 
-A IA interpreta.
+Os dados dos moradores devem ser tratados com responsabilidade, e o funcionamento local deve ser priorizado sempre que possível.
+
+Quando um recurso depender de um serviço externo, essa dependência deve estar clara.
+
+Os moradores devem poder compreender quais informações são utilizadas, para onde são enviadas e por quê.
+
+Conveniência e privacidade precisam ser consideradas em cada decisão.
+
+---
+
+## Confiança exige transparência.
+
+Uma ação importante precisa poder ser explicada.
+
+O morador deve entender o que aconteceu, o que motivou a ação e quais escolhas estão disponíveis.
+
+A Atlas Home deve comunicar também suas limitações.
+
+Confiar na tecnologia depende de compreender seu comportamento.
+
+---
+
+## Segurança faz parte da experiência.
+
+Uma casa inteligente deve respeitar as consequências de cada ação.
+
+Ações críticas exigem regras e validações proporcionais ao risco.
+
+A conveniência nunca deve se sobrepor à segurança.
+
+A confiança deve ser construída com cuidado, consistência e responsabilidade.
+
+---
+
+## A inteligência artificial existe para auxiliar.
+
+Ela interpreta contextos.
 
 Explica.
 
@@ -93,57 +100,68 @@ Sugere.
 
 Conversa.
 
-Mas o controle continua sendo do usuário.
+E participa de automações dentro das permissões estabelecidas.
 
-Sempre.
+Decisões críticas nunca devem depender exclusivamente da inteligência artificial.
+
+O controle permanece com os moradores.
 
 ---
 
-## O futuro começa pela base.
+## Presença sem excesso.
 
-A Atlas Home é apenas o primeiro passo.
+A Atlas Home deve transmitir calma, clareza e precisão.
 
-Estamos construindo uma plataforma capaz de evoluir.
+Estar disponível sem disputar atenção.
 
-Novos dispositivos.
+Informar sem sobrecarregar.
 
-Novas tecnologias.
+Auxiliar sem invadir.
 
-Novas plataformas.
+Sua presença deve ser percebida pela utilidade e pela confiança que oferece.
 
-Tudo compartilhando os mesmos princípios.
+---
 
-Porque acreditamos que uma boa arquitetura é aquela que continua fazendo sentido muitos anos depois de ter sido criada.
+## Evoluir com a casa.
+
+As necessidades dos moradores mudam.
+
+Novos dispositivos chegam.
+
+Rotinas se transformam.
+
+A Atlas Home deve acompanhar essas mudanças sem perder simplicidade, coerência ou confiabilidade.
+
+Cada nova capacidade precisa resolver uma necessidade real e respeitar o que já funciona.
 
 ---
 
 ## Nossa visão
 
-Queremos que, um dia, a tecnologia da casa seja tão natural quanto a eletricidade.
+Fazer da automação residencial uma presença natural, confiável e quase invisível no cotidiano das pessoas.
 
-Sempre presente.
-
-Sempre disponível.
-
-Quase invisível.
+Uma tecnologia que simplifica a vida e amplia possibilidades, mantendo os moradores no centro de cada decisão.
 
 ---
 
-## Nosso compromisso
+## Atlas Home
 
-Construiremos a Atlas seguindo alguns princípios que nunca serão negociáveis:
+> Fazer a casa trabalhar a favor dos moradores, com inteligência, transparência e controle.
 
-- Privacidade em primeiro lugar.
-- Processamento local sempre que possível.
-- Transparência em todas as decisões.
-- Segurança acima da conveniência.
-- Design simples e elegante.
-- Tecnologia feita para pessoas.
+Existe uma inteligência silenciosa cuidando da sua casa.
 
 ---
 
-## Atlas
+# Referência
 
-Não é apenas uma plataforma.
+Este manifesto expressa os princípios definidos no [DNA da Atlas Home](00-dna-do-produto.md).
 
-É a ideia de que existe uma inteligência silenciosa cuidando da sua casa.
+---
+
+# Status do Documento
+
+Versão: 1.0 (Rascunho)
+
+Status: Em revisão
+
+Pendência: validar a imagem do manifesto em relação ao texto revisado.
