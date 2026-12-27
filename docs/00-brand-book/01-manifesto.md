@@ -160,8 +160,6 @@ Este manifesto expressa os princípios definidos no [DNA da Atlas Home](00-dna-d
 
 # Status do Documento
 
-Versão: 1.0 (Rascunho)
+Versão: 1.0
 
-Status: Em revisão
-
-Pendência: validar a imagem do manifesto em relação ao texto revisado.
+Status: Aprovado
