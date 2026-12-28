@@ -68,11 +68,11 @@ Alertas devem manter leitura e orientação para a ação. Não é necessário r
 
 Os critérios verificáveis dos componentes serão detalhados no Design System.
 
-# 6. Referência Visual Existente
+# 6. Referência Visual Aprovada
 
-A [imagem anterior da paleta](../../assets/branding/03-paleta-de-cores.png) permanece preservada no repositório como referência histórica.
+![Paleta de Cores da Atlas Home](../../assets/branding/03-paleta-de-cores.png)
 
-Ela ainda não foi validada contra os significados e valores desta revisão e não deve ser considerada especificação cromática atual.
+A imagem apresenta a base da interface, os estados da casa e os indicadores técnicos com a identidade visual aprovada. Os códigos da tabela são a referência exata para implementação; brilhos e efeitos ilustrativos da imagem não substituem esses valores.
 
 # 7. Evolução
 
@@ -80,8 +80,8 @@ Os tons podem receber ajustes após avaliação visual e de legibilidade. Esses 
 
 # Status do Documento
 
-Versão: 1.0 (Rascunho)
+Versão: 1.0
 
-Status: Significados, diretrizes e tons aprovados; imagem de referência e validação das combinações pendentes.
+Status: Aprovado
 
-Pendências: verificar as combinações na aplicação e atualizar a imagem da paleta conforme os tons aprovados.
+Texto, tons e imagem aprovados. A verificação das combinações em componentes e telas faz parte da aplicação no Design System.
