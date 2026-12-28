@@ -248,8 +248,6 @@ Esses comportamentos devem ser definidos em suas documentações próprias e ref
 
 # Status do Documento
 
-Versão: 1.0 (Rascunho)
+Versão: 1.0
 
-Status: Em revisão
-
-Pendência: conferir a imagem em relação ao texto aprovado.
+Status: Aprovado
