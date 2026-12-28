@@ -1,202 +1,87 @@
-# Paleta de Cores
+# Paleta de Cores da Atlas Home
 
-> Este documento define a identidade cromática da Atlas Home.
-
-![Paleta de Cores da Atlas](../../assets/branding/03-paleta-de-cores.png)
-
-A paleta de cores representa não apenas a identidade visual da plataforma, mas também o estado operacional da residência.
-
----
+> Este documento define a direção cromática da Atlas Home e os significados das cores.
 
 # 1. Objetivo
 
-As cores da Atlas possuem três funções principais:
+As cores devem representar a identidade do produto, comunicar estados e orientar a atenção dos moradores, de acordo com a [Identidade Visual](02-identidade-visual.md).
 
-- representar a identidade da plataforma;
-- comunicar o estado da casa;
-- orientar a atenção do usuário.
+O azul é a cor principal. A interface utiliza superfícies predominantemente escuras, com destaques criteriosos para preservar calma, clareza e conforto.
 
-As cores nunca deverão ser utilizadas apenas por estética.
+# 2. Referências Cromáticas Iniciais
 
-Cada cor possui um significado.
+Os valores abaixo são referências iniciais aprovadas para avaliação prática, sujeitos a ajustes visuais. Não são valores extraídos da imagem anterior nem uma especificação final de componentes.
 
----
+| Uso | Referência |
+|---|---|
+| Fundo principal | `#0B1020` |
+| Superfícies e painéis | `#151E30` |
+| Texto principal | `#F3F6FC` |
+| Texto secundário | `#B6C2D6` |
+| Azul principal | `#5B9DFF` |
+| Azul profundo | `#315A9B` |
+| Roxo | `#B794F4` |
+| Laranja | `#F5A65B` |
+| Vermelho | `#FF6B75` |
+| Cinza | `#94A3B8` |
+| Ciano | `#55D6E8` |
 
-# 2. Conceito
+# 3. Significados das Cores
 
-A Atlas utiliza uma identidade baseada em tecnologia, profundidade e tranquilidade.
+| Estado ou condição | Cor | Significado |
+|---|---|---|
+| Casa Ativa | Azul | Operação habitual da residência. |
+| Boa Noite | Azul profundo | Configuração noturna ativa, com apresentação mais discreta. |
+| Câmeras desativadas | Roxo | Desativação da captura das câmeras abrangidas pela configuração, confirmada conforme as regras de comportamento. |
+| Segurança ou Férias | Laranja | Configuração de proteção ativa para ausência dos moradores ou férias. Não garante disponibilidade integral do monitoramento. |
+| Emergência | Vermelho | Alerta crítico que exige atenção. |
+| Indisponibilidade | Cinza | Dispositivo, integração ou serviço sem comunicação, identificado individualmente. |
+| Atualização ou sincronização | Ciano | Operação técnica em andamento no componente correspondente. |
 
-A plataforma evita cores extremamente saturadas e contrastes agressivos.
+Indisponibilidade e atualização são condições técnicas, não estados globais da residência.
 
-O objetivo é transmitir calma, precisão e inteligência.
+O roxo não significa processamento totalmente local. Sua aplicação depende da confirmação do estado das câmeras, não apenas do envio de um comando.
 
----
+# 4. Aplicação no Pulse e nos Indicadores
 
-# 3. Cor Principal
+O Pulse comunica o estado predominante da casa.
 
-A identidade principal da Atlas será construída em torno do azul.
+Uma falha isolada ou atualização de componente não substitui automaticamente sua cor predominante. O componente afetado recebe um indicador próprio.
 
-O azul representa:
+Condições simultâneas permanecem visíveis por meio de indicadores complementares.
 
-- confiança;
-- estabilidade;
-- inteligência;
-- tecnologia;
-- segurança.
+A prioridade entre estados e as regras de câmeras e notificações são definidas em [Estados da Casa, Câmeras e Notificações](../01-visao-geral/04-estados-cameras-e-notificacoes.md). Este documento não redefine comportamentos operacionais.
 
-Esta será a cor predominante da plataforma.
+Funcionalidades e integrações, como música, interfone e modos complementares, utilizam indicadores próprios, sem alterar por si só a cor predominante do Pulse.
 
----
+# 5. Legibilidade e Conforto
 
-# 4. Cores Secundárias
+A informação deve ser compreensível também por texto, ícone ou outro indicador, sem depender exclusivamente da cor.
 
-Além da cor principal, a Atlas utilizará:
+As cores de destaque não definem automaticamente fundos de botões nem combinações de texto.
 
-- Azul Escuro
-- Ciano
-- Branco
-- Grafite
-- Preto Profundo
+Cada combinação deverá ser verificada na aplicação, considerando contraste, transparência, tamanho dos elementos, iluminação e dispositivo.
 
-Essas cores serão utilizadas para criar profundidade e contraste.
+O azul profundo poderá apoiar a expressão ambiental noturna; não deve ser presumido adequado para texto pequeno sobre fundo escuro.
 
----
+Alertas devem manter leitura e orientação para a ação. Não é necessário recolorir toda a interface para comunicar um estado.
 
-# 5. Estados da Casa
+Os critérios verificáveis dos componentes serão detalhados no Design System.
 
-O Pulse Nebula será responsável por representar visualmente o estado atual da residência.
+# 6. Referência Visual Existente
 
-## 🟦 Casa Ativa
+A [imagem anterior da paleta](../../assets/branding/03-paleta-de-cores.png) permanece preservada no repositório como referência histórica.
 
-Cor principal da Atlas.
+Ela ainda não foi validada contra os significados e valores desta revisão e não deve ser considerada especificação cromática atual.
 
-Representa funcionamento normal.
+# 7. Evolução
 
----
-
-## 🌙 Boa Noite
-
-Azul profundo.
-
-Transmite calma.
-
-Reduz a intensidade luminosa da interface.
-
----
-
-## 🟣 Privacidade
-
-Roxo.
-
-Representa que recursos relacionados à privacidade estão ativos.
-
-Exemplos:
-
-- câmeras desativadas;
-- modo privacidade;
-- processamento totalmente local.
-
----
-
-## 🟠 Segurança
-
-Laranja.
-
-Indica que a residência está protegida.
-
-Exemplo:
-
-- todos saíram de casa;
-- alarmes ativos;
-- monitoramento intensificado.
-
----
-
-## 🔴 Emergência
-
-Vermelho.
-
-Representa situações críticas.
-
-Exemplos:
-
-- incêndio;
-- vazamento de gás;
-- invasão.
-
-Toda a interface adapta-se para facilitar a tomada de decisão.
-
----
-
-## ⚪ Offline
-
-Cinza.
-
-Indica indisponibilidade de algum serviço.
-
-Não representa erro crítico.
-
----
-
-## 🔷 Atualização
-
-Ciano.
-
-Representa sincronizações, carregamentos e processamento de informações.
-
----
-
-# 6. Funcionalidades
-
-Funcionalidades não alteram a cor principal do Pulse Nebula.
-
-Exemplos:
-
-- Proteção Infantil
-- Modo Pet
-- Xbox
-- Spotify
-- Interfone
-
-Essas funcionalidades serão representadas por indicadores próprios no Dashboard.
-
-O Pulse Nebula continuará representando apenas o Estado da Casa.
-
----
-
-# 7. Interface
-
-A interface utilizará predominantemente tons escuros.
-
-Os elementos coloridos serão utilizados apenas para destacar informações relevantes.
-
-O fundo da plataforma deverá permanecer discreto para valorizar o Pulse Nebula.
-
----
-
-# 8. Contraste
-
-Toda combinação de cores deverá priorizar:
-
-- conforto visual;
-- leitura;
-- acessibilidade;
-- uso prolongado.
-
----
-
-# 9. Evolução
-
-A paleta poderá receber novas cores futuramente.
-
-Entretanto, a identidade principal baseada no azul deverá permanecer.
-
----
+Os tons podem receber ajustes após avaliação visual e de legibilidade. Esses ajustes devem ser documentados, mantendo os significados aprovados e a identidade principal baseada no azul.
 
 # Status do Documento
 
 Versão: 1.0 (Rascunho)
 
-Status: Em desenvolvimento
+Status: Significados e diretrizes aprovados; validação visual pendente.
 
-Última atualização: 29/08/2026
+Pendências: avaliar os tons na prática, verificar suas combinações e revisar a imagem da paleta.
