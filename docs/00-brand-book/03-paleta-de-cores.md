@@ -10,7 +10,7 @@ O azul é a cor principal. A interface utiliza superfícies predominantemente es
 
 # 2. Referências Cromáticas Iniciais
 
-Os valores abaixo são referências iniciais aprovadas para avaliação prática, sujeitos a ajustes visuais. Não são valores extraídos da imagem anterior nem uma especificação final de componentes.
+Os valores abaixo foram aprovados na prévia visual da paleta. O roxo, o laranja e o vermelho foram ajustados para maior intensidade e saturação. Não são valores extraídos da imagem anterior nem uma especificação final de componentes. As combinações devem ser verificadas em cada aplicação.
 
 | Uso | Referência |
 |---|---|
@@ -20,9 +20,9 @@ Os valores abaixo são referências iniciais aprovadas para avaliação prática
 | Texto secundário | `#B6C2D6` |
 | Azul principal | `#5B9DFF` |
 | Azul profundo | `#315A9B` |
-| Roxo | `#B794F4` |
-| Laranja | `#F5A65B` |
-| Vermelho | `#FF6B75` |
+| Roxo | `#A970FF` |
+| Laranja | `#FF922E` |
+| Vermelho | `#FF465C` |
 | Cinza | `#94A3B8` |
 | Ciano | `#55D6E8` |
 
@@ -82,6 +82,6 @@ Os tons podem receber ajustes após avaliação visual e de legibilidade. Esses 
 
 Versão: 1.0 (Rascunho)
 
-Status: Significados e diretrizes aprovados; validação visual pendente.
+Status: Significados, diretrizes e tons aprovados; imagem de referência e validação das combinações pendentes.
 
-Pendências: avaliar os tons na prática, verificar suas combinações e revisar a imagem da paleta.
+Pendências: verificar as combinações na aplicação e atualizar a imagem da paleta conforme os tons aprovados.
