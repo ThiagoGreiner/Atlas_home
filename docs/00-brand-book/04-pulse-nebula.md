@@ -1,369 +1,248 @@
-# Pulse Nebula
+# Pulse Nebula da Atlas Home
 
-> O Pulse Nebula é a representação visual do Atlas Core.
->
-> Ele não é apenas uma animação.
->
-> Ele representa uma inteligência viva.
+> O Pulse Nebula representa visualmente a presença e a atividade do Atlas Core na experiência da Atlas Home.
 
-![Pulse Nebula](../../assets/branding/04-pulse-nebula.png)
+![Pulse Nebula da Atlas Home](../../assets/branding/04-pulse-nebula.png)
 
 ---
 
 # 1. Objetivo
 
-O Pulse Nebula é a identidade visual da Atlas.
+Comunicar presença, atividade, estados e interações de maneira reconhecível, discreta e coerente com o [DNA da Atlas Home](00-dna-do-produto.md).
 
-Assim como uma assinatura representa uma pessoa, o Pulse representa a presença da Atlas.
-
-Ele deve transmitir inteligência, vida, processamento e tranquilidade.
-
-Sua função não é decorar a interface.
-
-Sua função é comunicar que a Atlas está presente.
+O Pulse é um elemento de expressão do produto. Ele não substitui o logotipo, os controles da interface ou as informações necessárias para compreender uma situação.
 
 ---
 
 # 2. Conceito
 
-O Pulse Nebula foi concebido para representar visualmente uma inteligência viva.
+O Pulse utiliza a metáfora de um organismo digital.
 
-Enquanto a Atlas permanece em silêncio, sua respiração continua.
+Respiração, partículas e conexões sugerem continuidade, processamento e resposta.
 
-Enquanto a casa funciona, impulsos percorrem sua rede neural.
+Expressões como “vida” e “pensamento” descrevem sua linguagem visual. Não representam consciência real nem comprovam que exista processamento, escuta ou monitoramento ativo naquele momento.
 
-Quando algo acontece, todo o sistema reage de forma orgânica, como um organismo digital.
-
-O Pulse nunca representa energia.
-
-Ele representa processamento.
-
-Ele representa a consciência da Atlas.
+A animação ambiente deve ser distinguível das respostas a atividades reais.
 
 ---
 
-# 3. Filosofia
+# 3. Anatomia
 
-A Atlas nunca deve parecer um computador executando comandos.
+## Halo externo
 
-Ela deve transmitir a sensação de uma inteligência que observa, compreende e responde naturalmente.
-
-O Pulse é a manifestação visual dessa inteligência.
-
-Ele nunca desaparece.
-
-Nunca entra em repouso absoluto.
-
-Nunca deixa de existir.
-
-Assim como um cérebro continua funcionando durante o sono, o Pulse permanece vivo mesmo quando não está interagindo com o usuário.
-
----
-
-# 4. Anatomia
-
-O Pulse Nebula é composto por diferentes camadas.
-
-Cada uma possui uma função específica.
-
-## Glow Externo
-
-Halo luminoso responsável pela profundidade visual.
-
----
+Cria profundidade por meio de iluminação sutil.
 
 ## Partículas
 
-Representam pequenos impulsos de informação.
+Compõem a estrutura visual e permitem representar impulsos e transições.
 
-Nunca permanecem estáticas.
+## Campo nebuloso
 
----
+Produz volume e variação orgânica da forma.
 
-## Campo Nebuloso
+## Fluxo neural
 
-Responsável pela sensação de volume.
-
-Sua forma muda lentamente.
-
----
-
-## Fluxo Neural
-
-Rede dinâmica que conecta toda a nebulosa.
-
-Representa o processamento contínuo da Atlas.
-
----
+Conecta visualmente as partes da nebulosa e conduz os impulsos.
 
 ## Núcleo
 
-Centro de consciência.
+Organiza o foco visual e a convergência dos movimentos.
 
-Todas as ações convergem para ele.
+## Símbolo da Atlas Home
 
----
+Mantém o desenho aprovado da identidade visual, incluindo suas proporções e seu detalhe interno curvo.
 
-## Logo Atlas
-
-Representa a identidade da plataforma.
-
-Ela nunca desaparece.
+As mudanças de estado podem alterar sua cor e iluminação, preservando sua geometria.
 
 ---
 
-# 5. Comportamentos
-
-O Pulse possui três comportamentos independentes.
+# 4. Comportamentos Fundamentais
 
 ## Respiração
 
-Representa vida.
+Movimento ambiente lento, suave e quase imperceptível.
 
-Acontece continuamente.
+A referência inicial é de 6 a 10 segundos por ciclo em repouso.
 
-Nunca para.
+A respiração expressa continuidade visual, não atividade de microfone ou confirmação de funcionamento dos serviços.
 
-Características:
+## Fluxo neural
 
-- extremamente lenta;
-- suave;
-- orgânica;
-- quase imperceptível.
+Movimento de impulsos e conexões pela nebulosa.
 
-Duração:
-
-6 a 10 segundos por ciclo.
-
----
-
-## Fluxo Neural
-
-Representa pensamento.
-
-Impulsos percorrem constantemente toda a nebulosa.
-
-Esses impulsos:
-
-- mudam de direção;
-- criam novas conexões;
-- reorganizam partículas;
-- nunca repetem exatamente o mesmo caminho.
-
-O Fluxo Neural nunca é interrompido.
-
----
+Em repouso, permanece discreto. Durante uma interação real, pode mudar sua distribuição e intensidade para comunicar a etapa em andamento.
 
 ## Pulsação
 
-Representa ação.
+Resposta breve a uma interação ou evento relevante.
 
-Acontece apenas quando existe um evento importante.
+Após a resposta, o Pulse retorna gradualmente ao comportamento correspondente ao estado vigente da casa.
 
-Exemplos:
-
-- comando de voz;
-- porta aberta;
-- campainha;
-- alerta;
-- notificação;
-- automação executada.
-
-A pulsação é rápida.
-
-Após ela, o Pulse retorna naturalmente ao estado anterior.
+A pulsação deve ser perceptível sem ser brusca ou produzir flashes.
 
 ---
 
-# 6. Fluxo de Interação
+# 5. Interação com a Assistente Atlas
 
-Quando o usuário diz:
-
-"Atlas"
-
-O Pulse executa o seguinte fluxo.
+O fluxo visual deve acompanhar as etapas efetivamente informadas pelo sistema.
 
 ## Repouso
 
-Respiração lenta.
-
-Fluxo Neural discreto.
-
----
+Respiração lenta e fluxo discreto, quando a animação estiver habilitada.
 
 ## Despertar
 
-A respiração acelera.
-
-O brilho aumenta.
-
-O usuário percebe que a Atlas está ouvindo.
-
----
+Transição que confirma o início de uma interação reconhecida pela plataforma.
 
 ## Escuta
 
-O Pulse responde às variações da voz.
+Resposta visual à captação de voz, somente enquanto a escuta estiver efetivamente ativa.
 
-O Fluxo Neural aumenta de intensidade.
+## Processamento
 
----
-
-## Pensamento
-
-As conexões reorganizam-se.
-
-Os impulsos convergem para o núcleo.
-
-A Atlas está processando.
-
----
+Reorganização dos fluxos enquanto a solicitação estiver sendo processada.
 
 ## Resposta
 
-Uma pulsação percorre toda a nebulosa.
+Expressão visual acompanhando a resposta da assistente ou o resultado da solicitação.
 
-A Atlas executa a ação solicitada.
-
----
+Uma resposta pode informar sucesso, falha, limitação ou necessidade de confirmação.
 
 ## Retorno
 
-O Pulse desacelera.
+Transição gradual para a apresentação correspondente ao estado atual da casa.
 
-Volta gradualmente ao ritmo normal.
+O fluxo não deve pressupor sucesso. A conclusão da animação não comprova que um dispositivo executou a ação.
 
 ---
 
-# 7. Estados da Casa
+# 6. Cor e Estado Predominante
 
-O comportamento do Pulse muda conforme o estado da residência.
+As cores seguem a [Paleta de Cores](03-paleta-de-cores.md).
+
+O Pulse apresenta o estado predominante definido em [Estados da Casa, Câmeras e Notificações](../01-visao-geral/04-estados-cameras-e-notificacoes.md).
+
+Condições simultâneas continuam acessíveis por indicadores complementares.
+
+As etapas de escuta, processamento e resposta podem alterar o movimento, mas devem preservar a identificação do estado da casa.
+
+---
+
+# 7. Expressão dos Estados
 
 ## Casa Ativa
 
-Respiração equilibrada.
-
-Fluxo Neural distribuído.
-
----
+Respiração equilibrada e fluxo discreto, distribuído pela nebulosa.
 
 ## Boa Noite
 
-Respiração mais lenta.
+Menor intensidade luminosa e movimento mais contido, preservando a leitura das informações.
 
-Poucos impulsos.
+## Câmeras desativadas
 
----
+Apresentação roxa quando essa condição estiver confirmada conforme as regras de comportamento.
 
-## Privacidade
+O movimento não deve sugerir que todos os dados estão sendo processados localmente.
 
-Fluxo Neural concentrado próximo ao núcleo.
+## Segurança ou Férias
 
-Representa processamento totalmente interno.
+Apresentação laranja, com fluxo perceptível e controlado.
 
----
+O nome da configuração ativa deve acompanhar a apresentação para distinguir Segurança de Férias.
 
-## Segurança
-
-Fluxo Neural mais intenso.
-
-Maior frequência de impulsos.
-
----
+Essa expressão não comprova disponibilidade integral dos equipamentos.
 
 ## Emergência
 
-Respiração acelerada.
+Apresentação vermelha com destaque visual proporcional à situação.
 
-Pulsações frequentes.
-
-Fluxo Neural intenso.
+O alerta deve incluir texto e ações pertinentes. A animação não pode prejudicar sua leitura nem substituir a identificação da ocorrência.
 
 ---
 
-## Offline
+# 8. Eventos e Frequência de Resposta
 
-Fluxo reduzido.
+Nem todo evento da residência deve gerar uma pulsação.
 
-Respiração continua.
+Interações diretas e eventos relevantes podem receber resposta visual, como:
 
----
+- início de uma interação com a assistente;
+- resultado de uma solicitação do morador;
+- campainha;
+- mudança relevante de configuração;
+- alerta que exige atenção.
 
-## Atualização
+Eventos rotineiros, como atualizações frequentes de sensores, não devem produzir pulsações contínuas.
 
-Fluxo Neural reorganizando conexões.
+Eventos próximos devem ser tratados sem sobrepor animações ou formar uma sequência excessiva de estímulos.
 
----
-
-# 8. Reação aos Eventos
-
-O Pulse responde aos acontecimentos da casa.
-
-Exemplos:
-
-- Porta aberta.
-- Luz ligada.
-- Campainha.
-- Sensor acionado.
-- Notificação.
-- Música iniciada.
-- Automação concluída.
-- Chuva detectada.
-- Janela aberta.
-- Fechadura destravada.
-
-Cada evento gera uma pequena pulsação que percorre a nebulosa.
+Os critérios detalhados de relevância serão definidos na experiência de notificações e automações.
 
 ---
 
-# 9. Proceduralidade
+# 9. Condições Técnicas
 
-O Pulse nunca utiliza animações em loop.
+A indisponibilidade ou atualização isolada de um componente utiliza um indicador próprio, sem substituir automaticamente a cor do Pulse.
 
-Cada ciclo é gerado dinamicamente.
+As regras de falha de monitoramento e de notificações pertencem ao documento de Estados da Casa, Câmeras e Notificações.
 
-As seguintes características mudam continuamente:
+Se a interface perder a conexão necessária para conhecer o estado atual da casa, deverá informar essa perda. Não deve apresentar um estado anterior como informação atual confirmada.
 
-- posição das partículas;
-- brilho;
-- conexões;
-- intensidade;
-- velocidade;
-- pequenas rotações.
-
-O usuário nunca verá dois ciclos exatamente iguais.
+A forma visual específica dessa perda de conexão deverá ser definida no Design System.
 
 ---
 
-# 10. Aplicação Inicial
+# 10. Movimento Orgânico
 
-A primeira implementação será destinada ao Dashboard da Atlas Home em tablets.
+A direção visual prioriza variações orgânicas, evitando a percepção de repetição mecânica.
 
-Todas as regras deste documento deverão considerar inicialmente apenas esse ambiente.
+Partículas, conexões, brilho e pequenas mudanças de forma podem variar dentro de limites controlados.
 
-As adaptações para celulares, televisores, relógios inteligentes e Atlas Nodes serão documentadas futuramente.
+A geração procedural é uma possibilidade de implementação, não uma exigência que se sobreponha ao desempenho ou à acessibilidade.
 
----
-
-# 11. Regras
-
-O Pulse deve:
-
-- permanecer sempre vivo;
-- respirar continuamente;
-- nunca parecer um indicador de carregamento;
-- nunca utilizar movimentos bruscos;
-- nunca desaparecer completamente;
-- transmitir calma e inteligência;
-- reforçar a identidade da Atlas.
+O resultado deve preservar a identidade mesmo em versões simplificadas.
 
 ---
 
-# 12. Evolução
+# 11. Acessibilidade e Desempenho
 
-O Pulse Nebula foi concebido para evoluir juntamente com a Atlas.
+O Pulse deve oferecer uma apresentação com movimento reduzido ou estática quando necessário.
 
-Novas animações, estados e interações poderão ser adicionados futuramente, desde que respeitem os princípios definidos neste documento.
+Sua identificação, o estado da casa e as informações relevantes devem permanecer compreensíveis nessas apresentações.
+
+A animação pode ser reduzida ou suspensa quando a interface estiver fora de exibição ou quando o dispositivo exigir economia de recursos.
+
+O Pulse não exige manter a tela ligada continuamente.
+
+Brilho e movimento devem se adaptar sem ocultar alertas ou prejudicar o uso da interface.
+
+---
+
+# 12. Aplicação entre Dispositivos
+
+O painel residencial em tablet permanece como referência inicial de composição.
+
+A aplicação no celular deve preservar símbolo, cores e significados, adaptando dimensão, quantidade de partículas e intensidade dos efeitos ao espaço e ao contexto de uso.
+
+O Pulse não precisa ocupar todas as telas nem competir com tarefas como consultar câmeras, controlar dispositivos ou ler um alerta.
+
+Outros formatos serão definidos quando entrarem efetivamente no escopo do produto.
+
+---
+
+# 13. Limites deste Documento
+
+Este documento define a expressão visual do Pulse.
+
+Ele não estabelece:
+
+- critérios de detecção de presença;
+- regras de ativação das câmeras;
+- critérios técnicos de emergência;
+- permissões dos moradores;
+- confirmação de funcionamento dos equipamentos.
+
+Esses comportamentos devem ser definidos em suas documentações próprias e refletidos fielmente pela interface.
 
 ---
 
@@ -371,6 +250,6 @@ Novas animações, estados e interações poderão ser adicionados futuramente, 
 
 Versão: 1.0 (Rascunho)
 
-Status: Em desenvolvimento
+Status: Em revisão
 
-Última atualização: 29/08/2026
+Pendência: conferir a imagem em relação ao texto aprovado.
