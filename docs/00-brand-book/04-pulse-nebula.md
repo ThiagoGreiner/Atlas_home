@@ -108,6 +108,16 @@ Expressão visual acompanhando a resposta da assistente ou o resultado da solici
 
 Uma resposta pode informar sucesso, falha, limitação ou necessidade de confirmação.
 
+### Resposta falada
+
+Enquanto a Assistente Atlas estiver falando, a própria nebulosa deve pulsar de acordo com a intensidade do áudio da resposta.
+
+A expansão e a luminosidade devem acompanhar a fala de forma suave, respeitando suas pausas, a redução de movimento e o conforto visual.
+
+Não utilizar barrinhas de equalizador para representar a voz. O símbolo “A” permanece estável no centro, sem deslocamento, rotação, deformação ou mudança de tamanho; sua cor continua seguindo o estado da casa.
+
+Na interface funcional, a pulsação deve ser guiada pelo áudio efetivamente reproduzido pela assistente, não por um ciclo arbitrário ou pelo microfone do morador. Ao terminar a fala, retorna gradualmente ao comportamento do estado vigente.
+
 ## Retorno
 
 Transição gradual para a apresentação correspondente ao estado atual da casa.
@@ -198,6 +208,10 @@ A direção visual prioriza variações orgânicas, evitando a percepção de re
 
 Partículas, conexões, brilho e pequenas mudanças de forma podem variar dentro de limites controlados.
 
+As partículas devem seguir trajetórias individuais, com variações suaves de direção, velocidade e profundidade. As conexões devem se formar e se desfazer conforme a proximidade das partículas, com transições suaves.
+
+A rotação de uma estrutura rígida não deve ser o movimento predominante. O símbolo “A” permanece estável enquanto a rede se transforma ao seu redor.
+
 A geração procedural é uma possibilidade de implementação, não uma exigência que se sobreponha ao desempenho ou à acessibilidade.
 
 O resultado deve preservar a identidade mesmo em versões simplificadas.
@@ -246,8 +260,26 @@ Esses comportamentos devem ser definidos em suas documentações próprias e ref
 
 ---
 
+# 14. Demonstração Animada Aprovada
+
+[![Prévia da demonstração v3 do Pulse Nebula](../../assets/branding/pulse-nebula/pulse-nebula-preview-v3.png)](../../assets/branding/pulse-nebula/pulse-nebula-demonstracao-v3.mp4)
+
+[Assistir ou baixar a demonstração v3 — MP4](../../assets/branding/pulse-nebula/pulse-nebula-demonstracao-v3.mp4).
+
+Referência de movimento aprovada, com aproximadamente um minuto, resolução de 1280 × 720 e sem áudio.
+
+A demonstração apresenta respiração, partículas com trajetórias individuais, conexões dinâmicas, interação, estados da casa e apresentações com movimento reduzido e estática.
+
+No trecho de fala, a intensidade de voz é simulada para ilustrar a pulsação da nebulosa. O vídeo não demonstra sincronização com uma voz real nem conexão com dispositivos da residência.
+
+Os tempos das etapas no vídeo são ilustrativos. Na interface funcional, cada etapa acompanha o sistema e a resposta falada acompanha o áudio real.
+
+A aprovação desta referência não confirma a implementação funcional da interface.
+
+---
+
 # Status do Documento
 
-Versão: 1.0
+Versão: 1.1
 
 Status: Aprovado
