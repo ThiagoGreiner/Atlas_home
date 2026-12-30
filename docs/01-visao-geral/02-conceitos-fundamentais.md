@@ -1,250 +1,281 @@
-# Conceitos Fundamentais
+# Conceitos Fundamentais da Atlas Home
 
-> Este documento define os principais conceitos utilizados pela plataforma Atlas.
+> Este documento estabelece o significado dos principais termos utilizados na documentação e na experiência da Atlas Home.
 
-Todos os documentos do projeto devem utilizar estas definições como referência.
+O glossário define o vocabulário do projeto. Ele não confirma funcionalidades implementadas nem substitui os documentos responsáveis por regras e decisões específicas.
 
 ---
 
 # 1. Atlas
 
-Atlas é o ecossistema completo de plataformas inteligentes desenvolvido neste projeto.
+Empresa de software responsável pelo desenvolvimento de produtos próprios e soluções digitais para clientes.
 
-A arquitetura foi concebida para permitir a criação de diferentes soluções, compartilhando a mesma base tecnológica e os mesmos princípios.
+Sua identidade institucional está definida no [DNA da marca Atlas](../00-brand-book/00-dna-da-marca.md).
 
-Exemplos:
-
-- Atlas Home
-- Atlas Business
-- Atlas Industrial
-- Atlas Cloud
-- Atlas Mobile
-- Atlas Node
-- Atlas SDK
+A empresa não deve ser confundida com o produto Atlas Home.
 
 ---
 
 # 2. Atlas Home
 
-Atlas Home é a plataforma de automação residencial da Atlas.
+Produto de automação residencial da Atlas, construído sobre o Home Assistant e destinado à experiência dos moradores.
 
-É o primeiro produto do ecossistema e servirá como base para a evolução das demais plataformas.
+Sua identidade está definida no [DNA do produto](../00-brand-book/00-dna-do-produto.md), e seu escopo geral está registrado na [Visão Geral](00-visao-geral.md).
 
 ---
 
 # 3. Plataforma
 
-Uma plataforma é uma solução completa destinada a um determinado ambiente.
+Conjunto organizado de recursos, interfaces e integrações que compõem a solução.
+
+Neste projeto, o termo se refere à Atlas Home, salvo indicação explícita de outro contexto.
+
+---
+
+# 4. Home Assistant
+
+Base utilizada pelo projeto para integração de dispositivos e serviços e para automação residencial.
+
+Home Assistant e Atlas Home não são nomes equivalentes: a Atlas Home utiliza essa base para oferecer sua experiência de produto.
+
+---
+
+# 5. Atlas Core
+
+Nome utilizado na documentação para o núcleo lógico de funcionamento da Atlas Home, cuja presença e atividade são representadas visualmente pelo Pulse Nebula.
+
+Suas responsabilidades, seus componentes e sua relação técnica com o Home Assistant ainda serão definidos na arquitetura.
+
+O nome não comprova a existência de um serviço independente ou de uma implementação concluída.
+
+---
+
+# 6. Módulo
+
+Parte funcional da plataforma, com responsabilidade definida.
+
+A existência de módulos não implica ausência de dependências entre eles.
+
+A divisão técnica e os nomes dos módulos serão consolidados na arquitetura. Exemplos antigos de nomes não devem ser tratados automaticamente como componentes aprovados.
+
+---
+
+# 7. Integração
+
+Conexão que permite à plataforma utilizar informações ou capacidades de um dispositivo ou serviço.
+
+O suporte deve ser verificado conforme o equipamento e as funções necessárias.
+
+Uma integração pode possuir dependências locais ou externas.
+
+---
+
+# 8. Interface e Dashboard
+
+Interface é o meio pelo qual o morador consulta informações e interage com a plataforma.
+
+Dashboard é uma apresentação gráfica de informações e controles da residência.
+
+O uso desses termos não determina se a implementação será um dashboard personalizado do Home Assistant ou uma aplicação independente.
+
+---
+
+# 9. Painel Residencial
+
+Tablet utilizado como referência inicial da experiência da Atlas Home dentro da residência.
+
+É um dispositivo de apresentação e interação. Não deve ser confundido automaticamente com o equipamento que executa o sistema.
+
+---
+
+# 10. Assistente Atlas
+
+Forma conversacional de interação com a Atlas Home.
+
+Pode interpretar solicitações, responder, explicar e auxiliar dentro das permissões e regras do produto.
+
+A assistente não representa toda a plataforma.
+
+Sua comunicação segue o [Tom de Voz](../00-brand-book/07-tom-de-voz.md).
+
+---
+
+# 11. Pulse Nebula
+
+Elemento de expressão visual da Atlas Home.
+
+Representa presença, atividade, estados e interações conforme sua documentação própria.
+
+Sua animação não comprova, por si só, escuta ativa, funcionamento de um serviço ou execução de uma ação.
+
+Referência: [Pulse Nebula](../00-brand-book/04-pulse-nebula.md).
+
+---
+
+# 12. Estado da Casa
+
+Condição da residência relevante para seu funcionamento e sua apresentação aos moradores.
+
+Diferentes condições podem coexistir.
+
+O estado predominante apresentado pelo Pulse é uma escolha de representação, conforme as prioridades aprovadas, e não significa que todas as demais condições deixaram de existir.
+
+Os significados e as regras estão registrados em [Estados da Casa, Câmeras e Notificações](04-estados-cameras-e-notificacoes.md).
+
+---
+
+# 13. Modo
+
+Configuração de comportamento da residência, como Segurança ou Férias, que pode reunir regras e ações.
+
+Um modo pode influenciar o estado apresentado pela interface.
+
+A distinção entre modo e estado não determina uma estrutura técnica de implementação.
+
+---
+
+# 14. Condição Técnica
+
+Situação de funcionamento de um dispositivo, integração ou serviço.
 
 Exemplos:
 
-- Atlas Home → Residências
-- Atlas Business → Empresas
-- Atlas Industrial → Indústrias
+- indisponibilidade;
+- atualização;
+- sincronização.
 
-Cada plataforma pode possuir módulos específicos, mantendo uma arquitetura comum.
-
----
-
-# 4. Módulo
-
-Um módulo representa uma área funcional da plataforma.
-
-Exemplos:
-
-- Atlas Voice
-- Atlas Guard
-- Atlas Vision
-- Atlas Privacy
-- Atlas Energy
-- Atlas Connect
-
-Cada módulo deve possuir responsabilidades bem definidas.
+Uma condição técnica isolada não deve ser tratada automaticamente como estado global da casa.
 
 ---
 
-# 5. Dashboard
+# 15. Câmeras Desativadas e Indisponibilidade
 
-O Dashboard é a interface gráfica da Atlas.
+Câmeras desativadas significa captura desativada intencionalmente, com confirmação conforme as regras aplicáveis.
 
-É através dele que o usuário interage com a plataforma.
+Indisponibilidade significa ausência de comunicação ou acesso necessário para conhecer ou utilizar o equipamento.
 
-O Dashboard poderá ser exibido em:
+Uma câmera indisponível não pode ser presumida desativada.
 
-- Tablets
-- Celulares
-- Computadores
-- Painéis dedicados
+A indicação de câmeras desativadas também não significa que todo processamento da plataforma seja local.
 
 ---
 
-# 6. Assistente Atlas
+# 16. Automação e Cena
 
-A Assistente Atlas é a interface conversacional da plataforma.
+## Automação
 
-Ela será responsável por:
+Regra que executa ações quando condições ou eventos definidos são atendidos, respeitando permissões e configurações.
 
-- compreender comandos;
-- responder perguntas;
-- controlar dispositivos;
-- explicar ações;
-- auxiliar os moradores.
+## Cena
 
-A assistente poderá utilizar IA local e, quando necessário, serviços de IA online.
+Conjunto de configurações desejadas para dispositivos, aplicado em uma situação definida.
+
+Uma cena descreve a configuração pretendida. Sua ativação não comprova que todos os equipamentos atingiram o resultado solicitado.
 
 ---
 
-# 7. Estado da Casa
+# 17. Dispositivo
 
-Um Estado da Casa representa a condição operacional da residência.
+Equipamento utilizado ou integrado à experiência da Atlas Home.
 
-Exemplos:
+Exemplos incluem sensores, lâmpadas, câmeras, fechaduras e o tablet do painel.
 
-- Casa Ativa
-- Boa Noite
-- Segurança
-- Privacidade
-- Emergência
-
-Cada estado altera o comportamento de diversos módulos simultaneamente.
+Os recursos disponíveis dependem do equipamento e de sua integração.
 
 ---
 
-# 8. Modo
+# 18. Área, Ambiente e Cômodo
 
-Um Modo representa um comportamento específico, normalmente temporário ou complementar.
+Área é o termo utilizado na documentação técnica para organizar um espaço físico da residência e seus dispositivos.
 
-Exemplos:
+Ambiente é o termo utilizado na interface para apresentar essa organização aos moradores.
 
-- Proteção Infantil
-- Modo Pet
-- Modo Jogo
-- Receber Visitas
+Cômodo é uma expressão cotidiana que pode ser utilizada quando adequada ao espaço mencionado.
 
-Um modo pode coexistir com um Estado da Casa.
+Essa convenção de vocabulário não estabelece novos níveis de organização ou uma hierarquia técnica entre os termos.
 
 ---
 
-# 9. Automação
+# 19. Morador, Usuário e Permissão
 
-Uma automação é uma regra que executa ações automaticamente quando determinadas condições são atendidas.
+Morador é uma pessoa que vive na residência.
 
-Exemplo:
+Usuário é uma identidade utilizada para acessar a plataforma.
 
-Se começar a chover e a janela estiver aberta, a Atlas poderá sugerir ou executar seu fechamento, conforme a configuração definida.
+Permissão determina quais informações e ações estão disponíveis para essa identidade.
 
----
+Esses termos não são equivalentes. Viver na residência não implica acesso irrestrito ao sistema.
 
-# 10. Cena
-
-Uma cena representa um conjunto de configurações aplicadas simultaneamente.
-
-Exemplo:
-
-Cena "Cinema":
-
-- Luzes reduzidas
-- TV ligada
-- Soundbar ligada
-- Cortinas fechadas
+A organização de contas, perfis e permissões será definida na arquitetura.
 
 ---
 
-# 11. Dispositivo
+# 20. Comando, Confirmação e Resultado
 
-Qualquer equipamento integrado à Atlas.
+Comando é uma solicitação de ação enviada ao sistema ou a um equipamento.
 
-Exemplos:
+Confirmação de envio significa que o comando foi encaminhado. Não equivale à confirmação de execução.
 
-- Sensor
-- Fechadura
-- Lâmpada
-- Tablet
-- Câmera
-- Interruptor
+Resultado confirmado exige informação suficiente para afirmar o que efetivamente aconteceu.
+
+Quando não houver confirmação, a interface deve comunicar a incerteza conforme o Tom de Voz.
 
 ---
 
-# 12. Área
+# 21. Funcionamento Local e Acesso Remoto
 
-Uma Área representa um espaço físico da residência.
+Funcionamento local é a operação de um recurso no ambiente da residência, conforme suas dependências.
 
-Exemplos:
+Acesso remoto é a conexão de um usuário autorizado à plataforma quando estiver fora da rede local.
 
-- Sala
-- Cozinha
-- Quarto
-- Garagem
+Acesso remoto e processamento em nuvem são conceitos diferentes. A forma de acessar a casa não determina, por si só, onde todas as funções são executadas.
 
-Uma Área pode conter diversos dispositivos.
+As dependências de internet devem ser identificadas por recurso.
 
 ---
 
-# 13. Cômodo
+# 22. IA Local e IA Online
 
-Neste projeto, os termos Área e Cômodo serão considerados equivalentes.
+## IA Local
 
-O Home Assistant utiliza oficialmente o termo "Área".
+Inteligência artificial executada na infraestrutura local definida para o projeto.
 
-A documentação poderá utilizar ambos quando fizer sentido.
+Sua classificação não garante que todos os demais componentes da plataforma estejam livres de serviços externos.
 
----
+## IA Online
 
-# 14. Local First
+Inteligência artificial executada por um serviço externo, acessado pela rede.
 
-Princípio segundo o qual a plataforma deve funcionar localmente sempre que possível.
+Sua utilização deverá respeitar as permissões, os dados autorizados e as dependências documentadas.
 
-A internet será utilizada apenas para recursos que realmente dependam dela.
-
----
-
-# 15. Privacidade
-
-Conjunto de mecanismos que permitem ao usuário controlar como seus dados são coletados, processados e compartilhados.
+A escolha de modelos e ferramentas pertence à arquitetura.
 
 ---
 
-# 16. Segurança
+# 23. Privacidade e Segurança
 
-Conjunto de mecanismos destinados à proteção da residência, dos moradores e dos dispositivos.
+Privacidade trata do controle e do tratamento dos dados, incluindo coleta, processamento, acesso e compartilhamento.
 
----
+Segurança trata da proteção de pessoas, ambientes, dados e sistemas.
 
-# 17. IA Local
+Esses princípios são mais amplos que os nomes de modos ou indicadores utilizados na interface.
 
-Modelo de inteligência artificial executado dentro da própria residência.
-
-Exemplo:
-
-Ollama.
-
-Nenhum dado precisa sair da rede local para seu funcionamento.
+As regras específicas não devem ser deduzidas apenas de uma cor ou de um rótulo.
 
 ---
 
-# 18. IA Online
+# 24. MVP
 
-Serviços de inteligência artificial executados na nuvem.
+Recorte da primeira versão do produto, com funcionalidades e critérios de conclusão explicitamente definidos.
 
-Exemplos:
+O MVP da Atlas Home ainda precisa ser consolidado.
 
-- ChatGPT
-- Gemini
-
-Seu uso dependerá da autorização do usuário e das necessidades da tarefa.
-
----
-
-# 19. Ecossistema Atlas
-
-Conjunto de todas as plataformas, módulos, dispositivos e serviços que compõem a Atlas.
+Uma necessidade registrada ou uma capacidade pretendida não entra automaticamente nesse recorte.
 
 ---
 
 # Status do Documento
 
-Versão: 1.0 (Rascunho)
+Versão: 1.0
 
-Status: Em desenvolvimento
-
-Última atualização: 26/08/2026
+Status: Aprovado
