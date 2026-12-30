@@ -1,211 +1,47 @@
-# Atlas Home
+# Visão Geral da Atlas Home
 
-> Uma plataforma de automação residencial inteligente, privada e modular.
+> Guia dos documentos que apresentam o projeto, orientam seu desenvolvimento e estabelecem seu vocabulário.
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-blue)
-![Versão](https://img.shields.io/badge/version-0.1.0-orange)
-![Licença](https://img.shields.io/badge/license-Definir-lightgrey)
+A Atlas Home é o produto de automação residencial da Atlas, construído sobre o Home Assistant e destinado à experiência dos moradores.
 
----
+Esta pasta organiza as definições gerais do projeto. A aprovação de um documento registra decisões e requisitos; não comprova que as funcionalidades estejam implementadas.
 
-# O que é a Atlas?
+## Documentos desta Pasta
 
-A Atlas Home é uma plataforma de automação residencial construída sobre o Home Assistant.
+| Documento | Responsabilidade |
+|---|---|
+| [Visão Geral](00-visao-geral.md) | Apresentar o projeto, suas capacidades pretendidas, seus limites e as necessidades em avaliação. |
+| [Filosofia de Desenvolvimento](01-filosofia.md) | Orientar as decisões e o processo de desenvolvimento. |
+| [Conceitos Fundamentais](02-conceitos-fundamentais.md) | Definir o vocabulário utilizado na documentação e na experiência do produto. |
+| [Estados da Casa, Câmeras e Notificações](04-estados-cameras-e-notificacoes.md) | Registrar as regras aprovadas de prioridade visual, reativação de câmeras e notificações, com suas pendências técnicas. |
 
-Seu objetivo é oferecer uma experiência moderna, segura e intuitiva para controlar toda a residência através de uma interface própria, utilizando inteligência artificial, automações e processamento local sempre que possível.
+## Referências de Identidade
 
-A Atlas foi projetada para crescer além da automação residencial, tornando-se um ecossistema completo de soluções inteligentes.
+O [Brand Book](../00-brand-book/) reúne as definições de identidade, expressão visual e comunicação.
 
----
+- [DNA da marca Atlas](../00-brand-book/00-dna-da-marca.md): referência institucional da empresa.
+- [DNA da Atlas Home](../00-brand-book/00-dna-do-produto.md): identidade e princípios do produto residencial.
 
-# Princípios da Plataforma
+Cada assunto deve ser consultado em seu documento de referência. Este guia não substitui nem redefine essas decisões.
 
-A Atlas é construída seguindo alguns princípios fundamentais:
+## Definições Pendentes
 
-- 🏠 Local First
-- 🔒 Privacidade em Primeiro Lugar
-- 🤖 IA como Assistente
-- 📖 Transparência
-- 🧩 Modularidade
-- 🛡️ Segurança em Camadas
-- 📈 Evolução Contínua
+O recorte do MVP e a arquitetura ainda precisam ser consolidados.
 
-Mais detalhes estão disponíveis em:
+As avaliações de integrações, acesso remoto, comunicação audiovisual pelo tablet e uso experimental de AirTag estão registradas na Visão Geral.
 
-📄 `docs/00-visao-geral/01-filosofia.md`
+Os pontos necessários à implementação das regras de câmeras e notificações estão indicados no documento correspondente.
 
----
+Necessidades registradas, alternativas em avaliação e demonstrações visuais não devem ser tratadas como funcionalidades concluídas.
 
-# Estrutura do Projeto
+## Manutenção deste Guia
 
-```text
-atlas-home
-│
-├── backend/
-├── frontend/
-├── integrations/
-├── locales/
-│
-├── docs/
-│   ├── 00-visao-geral/
-│   ├── 01-arquitetura/
-│   ├── 02-dashboard/
-│   ├── 03-seguranca/
-│   ├── 04-privacidade/
-│   ├── 05-assistente/
-│   ├── 06-automacoes/
-│   ├── 07-hardware/
-│   └── CHANGELOG.md
-│
-└── README.md
-```
+Este README deve acompanhar os documentos efetivamente existentes e suas responsabilidades.
 
----
+Novos documentos devem ser acrescentados quando houver uma necessidade própria, evitando repetir conteúdos já mantidos em outra referência.
 
-# Roadmap
+## Status do Documento
 
-## Fase 0 — Fundação
+Versão: 1.0
 
-- [x] Organização do projeto
-- [ ] Documentação
-- [ ] Arquitetura
-- [ ] Padrões
-
----
-
-## Fase 1 — Infraestrutura
-
-- [ ] Home Assistant
-- [ ] Dashboard inicial
-- [ ] Usuários
-- [ ] Áreas
-- [ ] Estados da Casa
-
----
-
-## Fase 2 — Plataforma
-
-- [ ] Atlas Core
-- [ ] Atlas Dashboard
-- [ ] Atlas Voice
-- [ ] Atlas Guard
-- [ ] Atlas Privacy
-
----
-
-## Fase 3 — Inteligência Artificial
-
-- [ ] Ollama
-- [ ] IA Conversacional
-- [ ] Memória
-- [ ] Personalidade
-
----
-
-## Fase 4 — Hardware
-
-- [ ] Atlas Node
-- [ ] Atlas Camera
-- [ ] Sensores próprios
-
----
-
-# Documentação
-
-## Visão Geral
-
-- 00 - Visão Geral
-- 01 - Filosofia
-- 02 - Conceitos Fundamentais
-- 03 - Pilares da Plataforma
-
----
-
-## Arquitetura
-
-Em desenvolvimento.
-
----
-
-## Dashboard
-
-Em desenvolvimento.
-
----
-
-## Segurança
-
-Em desenvolvimento.
-
----
-
-## Privacidade
-
-Em desenvolvimento.
-
----
-
-## Assistente
-
-Em desenvolvimento.
-
----
-
-# Tecnologias
-
-A Atlas utilizará principalmente:
-
-- Home Assistant
-- Zigbee
-- Matter
-- MQTT
-- Home Assistant Voice
-- Ollama
-- Gemini
-- ChatGPT
-
----
-
-# Objetivos
-
-A Atlas pretende oferecer:
-
-- Automação residencial
-- Assistente inteligente
-- Segurança
-- Privacidade
-- Controle de energia
-- Monitoramento
-- Comunicação
-- Dashboard personalizado
-- Integração com IA
-
----
-
-# Futuro
-
-A Atlas foi projetada para evoluir para um ecossistema completo.
-
-Plataformas planejadas:
-
-- Atlas Home
-- Atlas Business
-- Atlas Industrial
-- Atlas Cloud
-- Atlas Mobile
-- Atlas Node
-- Atlas SDK
-
----
-
-# Status
-
-Projeto em fase inicial de arquitetura e documentação.
-
-Versão atual: **0.1.0**
-
----
-
-# Licença
-
-Ainda não definida.
+Status: Aprovado
