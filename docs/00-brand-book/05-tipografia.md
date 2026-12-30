@@ -157,6 +157,8 @@ A distribuição dos arquivos deverá preservar os avisos e a licença aplicáve
 
 # 11. Amostra Visual Aprovada
 
+![Tipografia da Atlas Home — Inter e pesos aprovados](../../assets/branding/05-tipografia.png)
+
 A avaliação visual aprovou a Inter nos pesos 400, 500, 600 e 700, com exemplos de:
 
 - comparação da mesma frase entre pesos;
@@ -184,7 +186,7 @@ Essas decisões deverão respeitar a família, os pesos e os princípios aqui ap
 
 # Status do Documento
 
-Versão: 1.0
+Versão: 1.1
 
 Status: Aprovado
 
