@@ -1,223 +1,196 @@
-# Filosofia de Desenvolvimento
+# Filosofia de Desenvolvimento da Atlas Home
 
-> Este documento define os princípios que orientam todas as decisões de arquitetura, desenvolvimento e evolução da plataforma Atlas.
+> Este documento orienta as decisões de desenvolvimento, integração e evolução da Atlas Home.
 
----
+O [DNA do produto](../00-brand-book/00-dna-do-produto.md) estabelece os princípios da Atlas Home. A [Visão Geral](00-visao-geral.md) apresenta o projeto e seus limites.
 
-# 1. Objetivo
-
-A filosofia da Atlas estabelece as diretrizes que devem ser seguidas durante todo o desenvolvimento da plataforma.
-
-Esses princípios têm prioridade sobre decisões técnicas pontuais e servem como referência sempre que houver dúvidas sobre qual caminho seguir.
+Esta Filosofia explica como aplicar essas definições durante o desenvolvimento, sem duplicá-las.
 
 ---
 
-# 2. Princípios Fundamentais
+# 1. Construir a Partir de Necessidades Reais
 
-## 2.1 Local First
+Toda funcionalidade deve começar pela compreensão do problema que pretende resolver.
 
-Tudo que puder funcionar localmente deverá funcionar localmente.
+Antes de propor uma solução, identificar:
 
-A internet nunca será um requisito para o funcionamento básico da casa.
+- quem utilizará o recurso;
+- qual necessidade será atendida;
+- quais recursos existentes já podem atendê-la;
+- quais limitações precisam ser consideradas;
+- como verificar se a solução funciona.
 
-Serviços externos serão utilizados apenas quando realmente necessários.
-
-### Exemplos
-
-- Previsão do tempo
-- Spotify
-- YouTube
-- ChatGPT
-- Gemini
-
-Mesmo sem internet, a Atlas deverá continuar executando:
-
-- automações;
-- sensores;
-- iluminação;
-- fechaduras;
-- alarmes;
-- dashboards;
-- estados da casa;
-- assistente local (quando possível).
+Tecnologias e funcionalidades não devem ser acrescentadas apenas por tendência ou aparência.
 
 ---
 
-## 2.2 Privacidade por Projeto
+# 2. Usar a Documentação como Referência
 
-A privacidade não será um recurso opcional.
+Decisões aprovadas devem ser registradas no repositório.
 
-Ela faz parte da arquitetura da plataforma.
+Não presumir que uma definição existe apenas porque foi mencionada anteriormente ou parece adequada.
 
-O usuário sempre deverá saber:
+Distinguir claramente:
 
-- quais dados estão sendo utilizados;
-- quais permanecem na rede local;
-- quais saíram da rede;
-- para onde foram enviados;
-- qual serviço os recebeu.
+- decisão aprovada;
+- proposta em avaliação;
+- necessidade registrada;
+- hipótese técnica;
+- funcionalidade implementada e verificada.
 
-Nenhum envio de dados deverá ocorrer de forma oculta.
+Cada assunto deve possuir uma referência principal. Outros documentos devem apontar para ela, evitando cópias que possam divergir.
 
----
-
-## 2.3 Transparência
-
-Toda decisão importante da Atlas deve poder ser explicada.
-
-Exemplo:
-
-> "Fechei a janela da cozinha porque começou a chover e o sensor informou que ela estava aberta."
-
-O usuário nunca deve ficar sem entender por que uma ação aconteceu.
+Quando houver conflito entre documentos, identificar e resolver a divergência antes de implementar o comportamento afetado.
 
 ---
 
-## 2.4 IA como Assistente
+# 3. Priorizar Funcionamento Local com Dependências Explícitas
 
-A inteligência artificial existe para auxiliar.
+As funções essenciais devem ser projetadas para funcionamento local.
 
-Ela interpreta contexto, conversa com os moradores e oferece sugestões.
+A capacidade de cada recurso funcionar sem internet deverá ser verificada conforme seus dispositivos, integrações e serviços.
 
-Entretanto, decisões críticas nunca dependerão exclusivamente da IA.
+Não presumir funcionamento offline apenas porque o recurso aparece no Home Assistant.
 
-Exemplos:
+Serviços externos podem ser utilizados quando necessários, com suas dependências e limitações documentadas.
 
-- desligar alarmes;
-- abrir portas;
-- desativar proteção infantil;
-- desligar câmeras.
+A implementação deve distinguir:
 
-Essas ações sempre exigirão regras adicionais de segurança.
+- perda de internet;
+- perda do acesso remoto;
+- indisponibilidade de uma integração;
+- indisponibilidade do próprio sistema local.
 
----
-
-## 2.5 Modularidade
-
-Cada componente da Atlas deverá funcionar de maneira independente.
-
-Exemplos de módulos:
-
-- Atlas Voice
-- Atlas Vision
-- Atlas Guard
-- Atlas Privacy
-- Atlas Energy
-- Atlas Connect
-
-Novos módulos poderão ser adicionados sem necessidade de reconstruir a plataforma.
+Essas situações podem ter consequências diferentes e não devem ser apresentadas como uma única falha genérica.
 
 ---
 
-## 2.6 Segurança em Camadas
+# 4. Aproveitar Integrações Existentes
 
-Nenhuma ação crítica deverá depender de um único fator.
+Aplicar a diretriz de integrações definida na Visão Geral: avaliar primeiro os recursos disponíveis no Home Assistant.
 
-Sempre que possível, utilizar múltiplas validações.
+Uma integração deve ser escolhida pelo suporte efetivo às necessidades do projeto, considerando funcionamento, manutenção e dependências.
 
-Exemplos:
+Quando houver uma limitação relevante, documentá-la e comparar alternativas antes de desenvolver uma conexão própria.
 
-- senha;
-- biometria;
-- celular autorizado;
-- reconhecimento facial;
-- confirmação manual.
+Padrões abertos e independência de fabricante devem orientar a avaliação quando forem adequados à necessidade.
+
+A escolha entre protocolos não deve seguir uma ordem universal: cada tecnologia deverá ser avaliada conforme sua função, os equipamentos e o contexto da residência.
 
 ---
 
-## 2.7 Expansão Contínua
+# 5. Tratar Privacidade e Segurança desde a Definição
 
-A Atlas deve permitir a integração de novos dispositivos sem necessidade de alterar sua arquitetura principal.
+Privacidade, permissões e segurança devem ser consideradas desde o planejamento de cada recurso.
 
-Adicionar um novo sensor deve significar apenas configurar um novo dispositivo, e não modificar a estrutura da plataforma.
+Antes da implementação, identificar:
 
----
+- quais dados serão utilizados;
+- onde serão processados;
+- quando poderão sair da rede local;
+- quem poderá acessar informações e executar ações;
+- quais consequências uma falha poderá causar;
+- quais validações serão necessárias.
 
-## 2.8 Independência de Fabricante
+Ações críticas devem receber regras e validações proporcionais ao risco.
 
-Sempre que possível, a Atlas deverá utilizar padrões abertos.
+Não escolher mecanismos como biometria ou reconhecimento facial apenas como demonstração de segurança. Sua necessidade e viabilidade devem ser justificadas na arquitetura.
 
-Prioridade:
-
-1. Matter
-2. Zigbee
-3. MQTT
-4. Wi-Fi Local
-5. Bluetooth
-
-Dependências de nuvem deverão ser evitadas.
+A Atlas Home não deve ser apresentada como substituta de equipamentos certificados de segurança ou de dispositivos médicos.
 
 ---
 
-## 2.9 Usuário no Controle
+# 6. Manter a IA dentro das Regras do Produto
 
-O morador sempre terá prioridade sobre qualquer automação.
+A inteligência artificial pode interpretar solicitações, explicar informações, conversar e auxiliar os moradores.
 
-A Atlas poderá sugerir ações.
+Seu uso deve respeitar permissões, configurações e limites de autonomia já aprovados.
 
-A decisão final pertence ao usuário.
+Decisões críticas não devem depender exclusivamente da IA.
 
----
+O resultado de um comando precisa ser confirmado pelo sistema ou pelo equipamento correspondente. Uma resposta da assistente não comprova a execução.
 
-## 2.10 Evolução Contínua
-
-A arquitetura deverá permitir crescimento constante.
-
-A plataforma nunca será considerada "pronta".
-
-Novas funcionalidades deverão ser incorporadas sem comprometer a estabilidade das existentes.
+A apresentação dessas informações deve seguir o documento de Tom de Voz.
 
 ---
 
-# 3. O que a Atlas NÃO será
+# 7. Separar Responsabilidades
 
-A Atlas não pretende:
+Componentes e integrações devem possuir responsabilidades identificáveis.
 
-- substituir equipamentos certificados de segurança;
-- substituir dispositivos médicos;
-- obrigar o uso de serviços em nuvem;
-- prender o usuário a um único fabricante.
+Modularidade não significa ausência de dependências. Quando existirem dependências, elas devem ser explícitas e compreensíveis.
 
----
+Evitar:
 
-# 4. Processo de Desenvolvimento
+- duplicar a mesma responsabilidade em diferentes partes;
+- criar módulos sem uma necessidade concreta;
+- assumir que todo componente funciona isoladamente;
+- estruturar o produto em torno de nomes ainda não definidos.
 
-Toda funcionalidade seguirá obrigatoriamente o seguinte fluxo:
-
-1. Definição do problema.
-2. Levantamento de requisitos.
-3. Discussão da arquitetura.
-4. Documentação.
-5. Protótipo.
-6. Implementação.
-7. Testes.
-8. Aprovação.
-
-Nenhuma implementação deverá ocorrer antes da conclusão da documentação.
+A organização técnica e os nomes dos componentes serão consolidados na arquitetura.
 
 ---
 
-# 5. Compromissos do Projeto
+# 8. Projetar Também para Falhas
 
-Durante todo o desenvolvimento da Atlas buscamos:
+Cada recurso deve considerar o que acontece quando sua execução falha ou não pode ser confirmada.
 
-- Simplicidade.
-- Confiabilidade.
-- Segurança.
-- Privacidade.
-- Escalabilidade.
-- Modularidade.
-- Transparência.
-- Facilidade de manutenção.
+A interface deve distinguir informação atual, informação antiga, resultado pendente e indisponibilidade.
 
-Esses compromissos deverão orientar todas as decisões futuras da plataforma.
+Não apresentar sucesso presumido nem esconder limitações conhecidas.
+
+As regras específicas já aprovadas para estados, câmeras e notificações permanecem em [Estados da Casa, Câmeras e Notificações](04-estados-cameras-e-notificacoes.md).
+
+Este documento não redefine esses comportamentos.
+
+---
+
+# 9. Desenvolver por Entregas Concluídas
+
+A Atlas Home poderá evoluir continuamente, mas cada fase e entrega deve possuir um objetivo e um critério de conclusão.
+
+Concluir uma etapa antes de abrir outra, respeitando a sequência aprovada do projeto.
+
+Ideias futuras devem ser registradas para avaliação posterior, sem ampliar silenciosamente o trabalho em andamento.
+
+Preparar a evolução quando houver uma necessidade real, evitando complexidade prematura.
+
+Uma entrega pode estar concluída e estável mesmo que o produto continue evoluindo.
+
+---
+
+# 10. Processo de Desenvolvimento
+
+Cada funcionalidade deverá seguir uma sequência proporcional à sua complexidade:
+
+1. Definição do problema e do objetivo.
+2. Levantamento dos requisitos e das limitações.
+3. Avaliação dos recursos existentes.
+4. Definição da arquitetura necessária.
+5. Registro da solução proposta.
+6. Protótipo, quando necessário.
+7. Implementação.
+8. Verificação do funcionamento e das situações de falha.
+9. Aprovação da entrega.
+
+Antes da implementação, os requisitos e as decisões necessários ao recurso devem estar documentados.
+
+Uma tecnologia ou hipótese avaliada em protótipo não deve ser apresentada como solução definitiva sem validação.
+
+---
+
+# 11. Limite deste Documento
+
+Esta Filosofia orienta o processo de desenvolvimento.
+
+Ela não escolhe tecnologias específicas, define o MVP ou substitui a arquitetura.
+
+Mudanças que afetem decisões aprovadas devem ser discutidas e registradas, mantendo coerência entre documentação, implementação e experiência dos moradores.
 
 ---
 
 # Status do Documento
 
-Versão: 1.0 (Rascunho)
+Versão: 1.0
 
-Status: Em desenvolvimento
-
-Última atualização: 26/08/2026
+Status: Aprovado
