@@ -2,6 +2,8 @@
 
 > Este documento define a identidade do produto Atlas Home e orienta sua experiência, comunicação e evolução.
 
+![DNA da Atlas Home](../../assets/branding/00-dna-do-produto.png)
+
 A Atlas Home é um produto da Atlas. O [DNA da marca Atlas](00-dna-da-marca.md) é a referência institucional; este documento reúne as definições específicas do produto residencial.
 
 ---
@@ -155,7 +157,7 @@ Essas regras serão definidas no documento de [Tom de Voz](07-tom-de-voz.md).
 
 # Status do Documento
 
-Versão: 1.0
+Versão: 1.1
 
 Status: Aprovado
 
