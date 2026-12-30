@@ -2,6 +2,8 @@
 
 > Este documento define como a Atlas Home se comunica por meio da interface, das notificações e da Assistente Atlas.
 
+![Tom de Voz da Atlas Home — princípios e exemplos aprovados](../../assets/branding/07-tom-de-voz.png)
+
 As diretrizes interpretam a personalidade definida no [DNA da Atlas Home](00-dna-do-produto.md). Elas não definem a comunicação institucional da empresa Atlas nem substituem as regras de comportamento do produto.
 
 ---
@@ -231,6 +233,6 @@ Os exemplos são referências de redação, não evidência de funcionalidades i
 
 # Status do Documento
 
-Versão: 1.0
+Versão: 1.1
 
 Status: Aprovado
