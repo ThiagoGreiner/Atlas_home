@@ -8,7 +8,7 @@ As definições gerais permanecem na [Visão Geral](../01-visao-geral/00-visao-g
 
 ## 1. Objetivo
 
-Disponibilizar uma instalação local do Home Assistant para avaliar integrações e validar controles com equipamentos existentes, sem aquisição de hardware nesta etapa.
+Disponibilizar uma instalação local do Home Assistant para avaliar integrações e validar controles com equipamentos existentes.
 
 O primeiro equipamento integrado e testado foi a TV da Sala de estar.
 
@@ -125,7 +125,7 @@ O arquivo de backup, a chave de restauração e as credenciais não fazem parte 
 
 A lâmpada apresentada possui identificação insuficiente para confirmar sua compatibilidade. Ela não foi integrada nem testada.
 
-A avaliação de outras lâmpadas ou de uma futura aquisição ficará para outra etapa, mediante verificação do modelo e da integração.
+A avaliação de outras lâmpadas ficará para outra etapa, mediante verificação do modelo e da integração.
 
 ### Xbox Series S
 
@@ -147,7 +147,7 @@ Esses trabalhos não devem ser apresentados como concluídos antes de sua execu�
 
 ## Status do Documento
 
-Versão: 1.0
+Versão: 1.1
 
 Status: Aprovado
 
